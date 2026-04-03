@@ -90,7 +90,6 @@ a {
 }
 
 /* ---------- Brand/logo area ---------- */
-/* ---------- Brand/logo area ---------- */
 .brand {
     display: flex;
     align-items: center;
@@ -273,7 +272,7 @@ h3 {
     border-radius: 24px;
     background:
         linear-gradient(rgba(71, 107, 87, 0.16), rgba(71, 107, 87, 0.16)),
-        url('images/comm-living.jpg') center/cover no-repeat,
+        url('images/house.jpg') center/cover no-repeat,
         linear-gradient(135deg, #d7c5b3, #f5ede2);
     position: relative;
     overflow: hidden;
@@ -478,11 +477,14 @@ section {
 }
 
 /* ---------- Contact section layout ---------- */
+/*
 .contact-wrap {
     display: grid;
-    grid-template-columns: 0.95fr 1.05fr;
+    grid-template-columns: 1fr;
     gap: 1.2rem;
     align-items: stretch;
+    max-width: 760px;
+    margin: 0 auto;
 }
 
 .contact-panel {
@@ -504,6 +506,108 @@ section {
     border-radius: 18px;
     padding: 0.9rem 1rem;
     background: rgba(255, 255, 255, 0.76);
+}
+*/
+/* ---------- Contact section wrapper ---------- */
+.contact-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.5rem;
+}
+
+/* ---------- Top row: contact + map ---------- */
+.contact-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+/* ---------- Left panel ---------- */
+.contact-panel {
+    background: linear-gradient(180deg, #fcfaf6, #f4ecdf);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+/* ---------- Right panel ---------- */
+.map-panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+
+.map-heading {
+    margin-bottom: 0.5rem;
+}
+
+.map-copy {
+    color: var(--muted);
+    margin-bottom: 1rem;
+}
+
+/* ---------- Contact detail boxes ---------- */
+.contact-list {
+    display: grid;
+    gap: 0.9rem;
+    margin-top: 1rem;
+}
+
+.contact-item {
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 0.9rem 1rem;
+    background: rgba(255, 255, 255, 0.76);
+}
+
+/* ---------- Map ---------- */
+.map-frame {
+    width: 100%;
+    min-height: 360px;
+    display: block;
+    border-radius: 20px;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+}
+
+.directions-btn {
+    margin-top: 0.8rem;
+    align-self: flex-start;
+}
+
+/* ---------- Form card below ---------- */
+.contact-form-card {
+    width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .contact-top {
+        grid-template-columns: 1fr;
+    }
+
+    .map-frame {
+        min-height: 280px;
+    }
+}
+
+@media (max-width: 680px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* ---------- Form styles ---------- */
@@ -627,5 +731,23 @@ textarea {
 
     .photo-frame {
         aspect-ratio: 4 / 4;
+    }
+    /* ---------- Google map embed ---------- */
+    .map-title {
+        margin: 1.2rem 0 0.8rem;
+        font-size: 1.2rem;
+    }
+
+    .map-frame {
+        width: 100%;
+        display: block;
+        margin-top: 0.25rem;
+        border-radius: 20px;
+        border: 1px solid var(--line);
+        box-shadow: var(--shadow);
+    }
+
+    .directions-btn {
+        margin-top: 0.8rem;
     }
 }
